@@ -28,7 +28,7 @@ Deep Learning Algorithm Yolov7 is Trained and Tested on custom vegetable dataset
 [[imgs/detected/mat.png]]
 
 ### Results
-| :-------- | :------- | 
+
 | [[imgs/detected/1.jpg]] | [[imgs/detected/2.jpg]] | 
 | :-------- | :------- | 
 | [[imgs/detected/3.jpg]] | [[imgs/detected/5.jpg]] | 
