@@ -18,7 +18,7 @@ following are list the web sections:
 ### Previews
 [[imgs/preview/home.png]]
 [[imgs/preview/Signup.png]]
-[[imgs/preview/get.png]]
+[[imgs/preview/get_v.png]]
 [[imgs/preview/got.png]]
 
 
